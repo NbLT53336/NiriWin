@@ -19,7 +19,7 @@
 |---|---|
 | Focus column left / right | `Alt+A` / `Alt+S` |
 | Move column left / right | `Alt+Shift+A` / `Alt+Shift+S` |
-| Cycle column width | `Alt+D` |
+| Cycle column width | `Alt+R` |
 | Floating / tiled | `Alt+V` |
 | Workspaces 1–9 | `Alt+1` … `Alt+9` |
 | Move window to workspace 1–9 | `Alt+Shift+1` … `Alt+Shift+9` |
