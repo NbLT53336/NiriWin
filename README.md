@@ -17,8 +17,8 @@
 
 | Action | Keys |
 |---|---|
-| Focus column left / right | `Alt+A` / `Alt+S` |
-| Move column left / right | `Alt+Shift+A` / `Alt+Shift+S` |
+| Focus column left / right | `Alt+H` / `Alt+L` |
+| Move column left / right | `Alt+Shift+H` / `Alt+Shift+L` |
 | Cycle column width | `Alt+R` |
 | Floating / tiled | `Alt+V` |
 | Workspaces 1–9 | `Alt+1` … `Alt+9` |
