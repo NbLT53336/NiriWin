@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="niriwin.ico" width="90" alt="NiriWin Logo">
+  <img src="NiriWin.ico" width="90" alt="NiriWin Logo">
   <br />
   <strong>NiriWin</strong> — a scrollable tiling window 11 manager for Windows inspired by Niri!
 </div>
