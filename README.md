@@ -7,7 +7,7 @@
 
 ## Hotkeys
 
-| Shortcut                                | Action                                                     |
+| Keys                                    | Action                                                     |
 | --------------------------------------- | ---------------------------------------------------------- |
 | `Alt+←` / `Alt+H`                       | Focus the column to the left                               |
 | `Alt+→` / `Alt+L`                       | Focus the column to the right                              |
