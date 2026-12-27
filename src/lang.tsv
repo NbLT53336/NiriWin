@@ -1,0 +1,170 @@
+Press any key to close	按任意键关闭	बंद करने के लिए कोई भी कुंजी दबाएँ	Pulsa cualquier tecla para cerrar	اضغط أي مفتاح للإغلاق	Appuyez sur une touche pour fermer	বন্ধ করতে যেকোনো কী চাপুন	Pressione qualquer tecla para fechar	بند کرنے کے لیے کوئی بھی کلید دبائیں
+NiriWin settings	NiriWin 设置	NiriWin सेटिंग्स	Ajustes de NiriWin	إعدادات NiriWin	Paramètres NiriWin	NiriWin সেটিংস	Configurações do NiriWin	NiriWin ترتیبات
+Save settings	保存设置	सेटिंग्स सहेजें	Guardar ajustes	حفظ الإعدادات	Enregistrer les paramètres	সেটিংস সংরক্ষণ	Salvar configurações	ترتیبات محفوظ کریں
+Load settings	加载设置	सेटिंग्स लोड करें	Cargar ajustes	تحميل الإعدادات	Charger les paramètres	সেটিংস লোড করুন	Carregar configurações	ترتیبات لوڈ کریں
+Could not save the file	无法保存文件	फ़ाइल सहेजी नहीं जा सकी	No se pudo guardar el archivo	تعذّر حفظ الملف	Impossible d’enregistrer le fichier	ফাইল সংরক্ষণ করা যায়নি	Não foi possível salvar o arquivo	فائل محفوظ نہ ہو سکی
+Settings saved	设置已保存	सेटिंग्स सहेजी गईं	Ajustes guardados	تم حفظ الإعدادات	Paramètres enregistrés	সেটিংস সংরক্ষিত	Configurações salvas	ترتیبات محفوظ ہو گئیں
+Settings loaded	设置已加载	सेटिंग्स लोड हुईं	Ajustes cargados	تم تحميل الإعدادات	Paramètres chargés	সেটিংস লোড হয়েছে	Configurações carregadas	ترتیبات لوڈ ہو گئیں
+Could not load the file	无法加载文件	फ़ाइल लोड नहीं हो सकी	No se pudo cargar el archivo	تعذّر تحميل الملف	Impossible de charger le fichier	ফাইল লোড করা যায়নি	Não foi possível carregar o arquivo	فائل لوڈ نہ ہو سکی
+Programs	程序	प्रोग्राम	Programas	البرامج	Programmes	প্রোগ্রাম	Programas	پروگرام
+Choose a program	选择程序	प्रोग्राम चुनें	Elegir un programa	اختر برنامجًا	Choisir un programme	প্রোগ্রাম বেছে নিন	Escolher um programa	پروگرام منتخب کریں
+Monitor	显示器	मॉनिटर	Monitor	الشاشة	Écran	মনিটর	Monitor	مانیٹر
+Failed to register hotkeys:	无法注册快捷键：	हॉटकी पंजीकृत नहीं हो सकीं:	No se registraron los atajos:	تعذّر تسجيل الاختصارات:	Raccourcis non enregistrés :	হটকি নিবন্ধন ব্যর্থ:	Falha ao registrar atalhos:	ہاٹ کیز رجسٹر نہ ہو سکیں:
+Config reloaded	配置已重新加载	कॉन्फ़िग दोबारा लोड हुआ	Configuración recargada	أُعيد تحميل الإعدادات	Configuration rechargée	কনফিগ পুনরায় লোড হয়েছে	Configuração recarregada	کنفگ دوبارہ لوڈ ہو گئی
+Settings	设置	सेटिंग्स	Ajustes	الإعدادات	Paramètres	সেটিংস	Configurações	ترتیبات
+Apply rules	应用规则	नियम लागू करें	Aplicar reglas	تطبيق القواعد	Appliquer les règles	নিয়ম প্রয়োগ করুন	Aplicar regras	قواعد لاگو کریں
+Disable	停用	बंद करें	Desactivar	تعطيل	Désactiver	নিষ্ক্রিয় করুন	Desativar	غیر فعال کریں
+Run at startup	开机启动	स्टार्टअप पर चलाएँ	Iniciar con el sistema	التشغيل عند بدء النظام	Lancer au démarrage	স্টার্টআপে চালু	Iniciar com o sistema	اسٹارٹ اپ پر چلائیں
+Exit	退出	बाहर निकलें	Salir	خروج	Quitter	প্রস্থান	Sair	باہر نکلیں
+General	常规	सामान्य	General	عام	Général	সাধারণ	Geral	عمومی
+Key bindings	快捷键	कुंजी बाइंडिंग	Atajos de teclado	اختصارات المفاتيح	Raccourcis clavier	কী বাইন্ডিং	Atalhos de teclado	کلیدی شارٹ کٹس
+Appearance	外观	रूप-रंग	Apariencia	المظهر	Apparence	চেহারা	Aparência	ظاہری شکل
+Program rules	程序规则	प्रोग्राम नियम	Reglas de programas	قواعد البرامج	Règles des programmes	প্রোগ্রাম নিয়ম	Regras de programas	پروگرام قواعد
+Exclusions	排除项	अपवाद	Exclusiones	الاستثناءات	Exclusions	ব্যতিক্রম	Exclusões	استثنیات
+About	关于	परिचय	Acerca de	حول	À propos	সম্পর্কে	Sobre	تعارف
+Search	搜索	खोजें	Buscar	بحث	Rechercher	অনুসন্ধান	Pesquisar	تلاش
+Nothing found	未找到任何内容	कुछ नहीं मिला	No se encontró nada	لا توجد نتائج	Aucun résultat	কিছু পাওয়া যায়নি	Nada encontrado	کچھ نہیں ملا
+Language	语言	भाषा	Idioma	اللغة	Langue	ভাষা	Idioma	زبان
+Window sizes	窗口尺寸	विंडो आकार	Tamaños de ventana	أحجام النوافذ	Tailles des fenêtres	উইন্ডোর আকার	Tamanhos de janela	ونڈو سائز
+Width of a new window	新窗口宽度	नई विंडो की चौड़ाई	Ancho de ventana nueva	عرض النافذة الجديدة	Largeur d’une nouvelle fenêtre	নতুন উইন্ডোর প্রস্থ	Largura de nova janela	نئی ونڈو کی چوڑائی
+Window width presets	窗口宽度预设	चौड़ाई प्रीसेट	Anchos predefinidos	أعراض معدّة مسبقًا	Largeurs prédéfinies	প্রস্থের প্রিসেট	Larguras predefinidas	چوڑائی کے پری سیٹ
+Window height presets	窗口高度预设	ऊँचाई प्रीसेट	Alturas predefinidas	ارتفاعات معدّة مسبقًا	Hauteurs prédéfinies	উচ্চতার প্রিসেট	Alturas predefinidas	اونچائی کے پری سیٹ
+Window behavior	窗口行为	विंडो व्यवहार	Comportamiento de ventanas	سلوك النوافذ	Comportement des fenêtres	উইন্ডোর আচরণ	Comportamento das janelas	ونڈو کا رویہ
+Restore a minimized window to its previous position	还原最小化窗口到原位置	छोटी की गई विंडो को पुरानी जगह लाएँ	Restaurar la posición tras minimizar	استعادة موضع النافذة المصغّرة	Restaurer la position après réduction	মিনিমাইজ করা উইন্ডো আগের স্থানে ফেরান	Restaurar posição após minimizar	چھوٹی کی گئی ونڈو پرانی جگہ بحال کریں
+Restore a minimized window to its previous width	还原最小化窗口到原宽度	छोटी की गई विंडो की पुरानी चौड़ाई लौटाएँ	Restaurar el ancho tras minimizar	استعادة عرض النافذة المصغّرة	Restaurer la largeur après réduction	মিনিমাইজ করা উইন্ডোর আগের প্রস্থ ফেরান	Restaurar largura após minimizar	چھوٹی کی گئی ونڈو کی چوڑائی بحال کریں
+Always center the active column	始终居中当前列	सक्रिय कॉलम हमेशा बीच में रखें	Centrar siempre la columna activa	توسيط العمود النشط دائمًا	Toujours centrer la colonne active	সক্রিয় কলাম সবসময় মাঝে রাখুন	Sempre centralizar a coluna ativa	فعال کالم ہمیشہ درمیان میں رکھیں
+Open new windows next to the active window	在当前窗口旁打开新窗口	नई विंडो सक्रिय विंडो के पास खोलें	Abrir ventanas junto a la activa	فتح النوافذ الجديدة بجوار النشطة	Ouvrir près de la fenêtre active	নতুন উইন্ডো সক্রিয়টির পাশে খুলুন	Abrir janelas ao lado da ativa	نئی ونڈو فعال ونڈو کے ساتھ کھولیں
+Focus follows the mouse	焦点跟随鼠标	फ़ोकस माउस के साथ चले	El foco sigue al ratón	التركيز يتبع الفأرة	Le focus suit la souris	ফোকাস মাউস অনুসরণ করে	O foco segue o mouse	فوکس ماؤس کے ساتھ چلے
+Scrolling	滚动	स्क्रॉलिंग	Desplazamiento	التمرير	Défilement	স্ক্রলিং	Rolagem	اسکرولنگ
+Auto-scroll speed	自动滚动速度	ऑटो-स्क्रॉल गति	Velocidad de autodesplazamiento	سرعة التمرير التلقائي	Vitesse du défilement auto	অটো-স্ক্রল গতি	Velocidade da rolagem automática	آٹو اسکرول رفتار
+Mouse wheel scroll speed	鼠标滚轮速度	माउस व्हील गति	Velocidad de la rueda	سرعة عجلة الفأرة	Vitesse de la molette	মাউস হুইল গতি	Velocidade da roda do mouse	ماؤس وہیل رفتار
+Workspace names	工作区名称	कार्यक्षेत्र के नाम	Nombres de espacios	أسماء مساحات العمل	Noms des espaces	ওয়ার্কস্পেসের নাম	Nomes das áreas	ورک اسپیس کے نام
+Theme	主题	थीम	Tema	السمة	Thème	থিম	Tema	تھیم
+Use system setting	跟随系统	सिस्टम के अनुसार	Como en el sistema	حسب النظام	Comme le système	সিস্টেম অনুযায়ী	Como no sistema	سسٹم کے مطابق
+Light	浅色	हल्का	Claro	فاتح	Clair	হালকা	Claro	ہلکا
+Dark	深色	गहरा	Oscuro	داكن	Sombre	গাঢ়	Escuro	گہرا
+Animations	动画	एनिमेशन	Animaciones	الحركات	Animations	অ্যানিমেশন	Animações	اینیمیشنز
+Animation curve	动画曲线	एनिमेशन वक्र	Curva de animación	منحنى الحركة	Courbe d’animation	অ্যানিমেশন কার্ভ	Curva de animação	اینیمیشن کرو
+Smooth	平滑	सहज	Suave	سلس	Fluide	মসৃণ	Suave	ہموار
+Spring	弹性	स्प्रिंग	Resorte	نابض	Ressort	স্প্রিং	Mola	اسپرنگ
+Animation speed	动画速度	एनिमेशन गति	Velocidad de animación	سرعة الحركة	Vitesse d’animation	অ্যানিমেশন গতি	Velocidade da animação	اینیمیشن رفتار
+Spacing	间距	अंतराल	Espaciado	التباعد	Espacement	ফাঁক	Espaçamento	فاصلہ
+Gap between windows	窗口间距	विंडो के बीच अंतर	Espacio entre ventanas	المسافة بين النوافذ	Espace entre fenêtres	উইন্ডোর মাঝে ফাঁক	Espaço entre janelas	ونڈوز کے درمیان فاصلہ
+Gap from screen edges	屏幕边缘间距	स्क्रीन किनारों से अंतर	Margen de pantalla	المسافة عن حواف الشاشة	Marge aux bords	স্ক্রিন প্রান্ত থেকে ফাঁক	Margem da tela	اسکرین کناروں سے فاصلہ
+Pill indicator	胶囊指示器	पिल संकेतक	Indicador de píldora	مؤشر الكبسولة	Indicateur pilule	পিল নির্দেশক	Indicador em pílula	پِل اشارہ
+Pill background	指示器背景	पिल पृष्ठभूमि	Fondo del indicador	خلفية المؤشر	Fond de l’indicateur	নির্দেশকের পটভূমি	Fundo do indicador	اشارے کا پس منظر
+Pill outline and symbols	指示器边框和符号	पिल रूपरेखा और चिह्न	Borde y símbolos	حدود المؤشر ورموزه	Contour et symboles	রূপরেখা ও চিহ্ন	Contorno e símbolos	خاکہ اور علامات
+Pill opacity	指示器不透明度	पिल अपारदर्शिता	Opacidad del indicador	عتامة المؤشر	Opacité de l’indicateur	নির্দেশকের অস্বচ্ছতা	Opacidade do indicador	اشارے کی دھندلاہٹ
+How long the pill stays on screen	指示器显示时长	पिल दिखने की अवधि	Tiempo en pantalla	مدة ظهور المؤشر	Durée d’affichage	পর্দায় থাকার সময়	Tempo na tela	اسکرین پر دورانیہ
+Active window outline	活动窗口边框	सक्रिय विंडो रूपरेखा	Borde de ventana activa	حدود النافذة النشطة	Contour de la fenêtre active	সক্রিয় উইন্ডোর রূপরেখা	Contorno da janela ativa	فعال ونڈو کا خاکہ
+Outline color around the active window	活动窗口边框颜色	सक्रिय विंडो की रूपरेखा का रंग	Color del borde activo	لون حدود النافذة النشطة	Couleur du contour actif	সক্রিয় উইন্ডোর রূপরেখার রং	Cor do contorno ativo	فعال ونڈو کے خاکے کا رنگ
+Outline width	边框宽度	रूपरेखा चौड़ाई	Grosor del borde	عرض الحدود	Épaisseur du contour	রূপরেখার প্রস্থ	Espessura do contorno	خاکے کی چوڑائی
+Window transparency	窗口透明度	विंडो पारदर्शिता	Transparencia de ventanas	شفافية النوافذ	Transparence des fenêtres	উইন্ডোর স্বচ্ছতা	Transparência das janelas	ونڈو شفافیت
+Per-program rules	按程序设置的规则	प्रति-प्रोग्राम नियम	Reglas por programa	قواعد لكل برنامج	Règles par programme	প্রোগ্রামভিত্তিক নিয়ম	Regras por programa	ہر پروگرام کے قواعد
+Add rule	添加规则	नियम जोड़ें	Añadir regla	إضافة قاعدة	Ajouter une règle	নিয়ম যোগ করুন	Adicionar regra	قاعدہ شامل کریں
+Apply now	立即应用	अभी लागू करें	Aplicar ahora	تطبيق الآن	Appliquer	এখনই প্রয়োগ	Aplicar agora	ابھی لاگو کریں
+Workspace	工作区	कार्यक्षेत्र	Espacio	مساحة العمل	Espace	ওয়ার্কস্পেস	Área	ورک اسپیس
+Width, %	宽度 %	चौड़ाई, %	Ancho, %	العرض، %	Largeur, %	প্রস্থ, %	Largura, %	چوڑائی، %
+Height, %	高度 %	ऊँचाई, %	Alto, %	الارتفاع، %	Hauteur, %	উচ্চতা, %	Altura, %	اونچائی، %
+No border	无边框	बिना बॉर्डर	Sin borde	بلا حدود	Sans bordure	বর্ডার ছাড়া	Sem borda	بغیر بارڈر
+Don't manage windows of these programs	不管理这些程序的窗口	इन प्रोग्रामों की विंडो न सँभालें	No gestionar estos programas	عدم إدارة نوافذ هذه البرامج	Ignorer ces programmes	এই প্রোগ্রামগুলো পরিচালনা করবেন না	Não gerenciar estes programas	ان پروگراموں کی ونڈوز نہ سنبھالیں
+Don't manage windows with these classes	不管理这些类的窗口	इन क्लास की विंडो न सँभालें	No gestionar estas clases	عدم إدارة هذه الفئات	Ignorer ces classes	এই ক্লাসগুলো পরিচালনা করবেন না	Não gerenciar estas classes	ان کلاسز کی ونڈوز نہ سنبھالیں
+Add a program	添加程序	प्रोग्राम जोड़ें	Añadir programa	إضافة برنامج	Ajouter un programme	প্রোগ্রাম যোগ করুন	Adicionar programa	پروگرام شامل کریں
+Add a window class	添加窗口类	विंडो क्लास जोड़ें	Añadir clase	إضافة فئة نافذة	Ajouter une classe	উইন্ডো ক্লাস যোগ করুন	Adicionar classe	ونڈو کلاس شامل کریں
+Add	添加	जोड़ें	Añadir	إضافة	Ajouter	যোগ করুন	Adicionar	شامل کریں
+Updates	更新	अपडेट	Actualizaciones	التحديثات	Mises à jour	আপডেট	Atualizações	اپ ڈیٹس
+Export settings	导出设置	सेटिंग्स निर्यात करें	Exportar ajustes	تصدير الإعدادات	Exporter les paramètres	সেটিংস রপ্তানি	Exportar configurações	ترتیبات برآمد کریں
+Export	导出	निर्यात	Exportar	تصدير	Exporter	রপ্তানি	Exportar	برآمد
+Import settings	导入设置	सेटिंग्स आयात करें	Importar ajustes	استيراد الإعدادات	Importer les paramètres	সেটিংস আমদানি	Importar configurações	ترتیبات درآمد کریں
+Import	导入	आयात	Importar	استيراد	Importer	আমদানি	Importar	درآمد
+Already used	已被使用	पहले से उपयोग में	Ya en uso	مستخدم بالفعل	Déjà utilisé	আগেই ব্যবহৃত	Já em uso	پہلے سے استعمال میں
+Add Alt, Ctrl, Shift or Win	请加上 Alt、Ctrl、Shift 或 Win	Alt, Ctrl, Shift या Win जोड़ें	Añade Alt, Ctrl, Shift o Win	أضف Alt أو Ctrl أو Shift أو Win	Ajoutez Alt, Ctrl, Shift ou Win	Alt, Ctrl, Shift বা Win যোগ করুন	Adicione Alt, Ctrl, Shift ou Win	Alt، Ctrl، Shift یا Win شامل کریں
+Search results	搜索结果	खोज परिणाम	Resultados	نتائج البحث	Résultats	অনুসন্ধান ফলাফল	Resultados	تلاش کے نتائج
+You have unsaved changes	有未保存的更改	बदलाव सहेजे नहीं गए	Hay cambios sin guardar	لديك تغييرات غير محفوظة	Modifications non enregistrées	অসংরক্ষিত পরিবর্তন আছে	Há alterações não salvas	غیر محفوظ تبدیلیاں ہیں
+Save changes	保存更改	बदलाव सहेजें	Guardar cambios	حفظ التغييرات	Enregistrer	পরিবর্তন সংরক্ষণ	Salvar alterações	تبدیلیاں محفوظ کریں
+Cancel	取消	रद्द करें	Cancelar	إلغاء	Annuler	বাতিল	Cancelar	منسوخ
+Partly	部分	आंशिक	Parcial	جزئي	Partiel	আংশিক	Parcial	جزوی
+On	开	चालू	Sí	تشغيل	Oui	চালু	Ligado	آن
+Off	关	बंद	No	إيقاف	Non	বন্ধ	Desligado	آف
+Press keys…	请按键…	कुंजी दबाएँ…	Pulsa teclas…	اضغط المفاتيح…	Appuyez…	কী চাপুন…	Pressione…	کلیدیں دبائیں…
+Not set	未设置	सेट नहीं	Sin asignar	غير محدد	Non défini	নির্ধারিত নয়	Não definido	مقرر نہیں
+Esc — cancel, Backspace — clear	Esc — 取消，Backspace — 清除	Esc — रद्द, Backspace — साफ़	Esc: cancelar, Backspace: borrar	Esc للإلغاء، Backspace للمسح	Esc : annuler, Retour : effacer	Esc — বাতিল, Backspace — মুছুন	Esc: cancelar, Backspace: limpar	Esc منسوخ، Backspace صاف
+Program	程序	प्रोग्राम	Programa	البرنامج	Programme	প্রোগ্রাম	Programa	پروگرام
+Workspace (1–9)	工作区 (1–9)	कार्यक्षेत्र (1–9)	Espacio (1–9)	مساحة العمل (1–9)	Espace (1–9)	ওয়ার্কস্পেস (1–9)	Área (1–9)	ورک اسپیس (1–9)
+Width / Height, %	宽度 / 高度 %	चौड़ाई / ऊँचाई, %	Ancho / Alto, %	العرض / الارتفاع، %	Largeur / Hauteur, %	প্রস্থ / উচ্চতা, %	Largura / Altura, %	چوڑائی / اونچائی، %
+Browse	浏览	ब्राउज़	Examinar	تصفّح	Parcourir	ব্রাউজ	Procurar	براؤز
+Save changes before closing?	关闭前保存更改？	बंद करने से पहले बदलाव सहेजें?	¿Guardar antes de cerrar?	حفظ التغييرات قبل الإغلاق؟	Enregistrer avant de fermer ?	বন্ধের আগে সংরক্ষণ করবেন?	Salvar antes de fechar?	بند کرنے سے پہلے محفوظ کریں؟
+Focus column to the left	聚焦左侧列	बाएँ कॉलम पर फ़ोकस	Enfocar columna izquierda	التركيز على العمود الأيسر	Focus colonne à gauche	বাম কলামে ফোকাস	Focar coluna à esquerda	بائیں کالم پر فوکس
+Focus column to the right	聚焦右侧列	दाएँ कॉलम पर फ़ोकस	Enfocar columna derecha	التركيز على العمود الأيمن	Focus colonne à droite	ডান কলামে ফোকাস	Focar coluna à direita	دائیں کالم پر فوکس
+Focus window above in the column	聚焦列中上方窗口	कॉलम में ऊपर की विंडो पर फ़ोकस	Enfocar ventana superior	التركيز على النافذة أعلى	Focus fenêtre au-dessus	উপরের উইন্ডোতে ফোকাস	Focar janela acima	اوپر والی ونڈو پر فوکس
+Focus window below in the column	聚焦列中下方窗口	कॉलम में नीचे की विंडो पर फ़ोकस	Enfocar ventana inferior	التركيز على النافذة أسفل	Focus fenêtre en dessous	নিচের উইন্ডোতে ফোকাস	Focar janela abaixo	نیچے والی ونڈو پر فوکس
+Focus first column	聚焦第一列	पहले कॉलम पर फ़ोकस	Enfocar primera columna	التركيز على أول عمود	Focus première colonne	প্রথম কলামে ফোকাস	Focar primeira coluna	پہلے کالم پر فوکس
+Focus last column	聚焦最后一列	आखिरी कॉलम पर फ़ोकस	Enfocar última columna	التركيز على آخر عمود	Focus dernière colonne	শেষ কলামে ফোকাস	Focar última coluna	آخری کالم پر فوکس
+Swap column with its left neighbor	与左侧列交换	कॉलम को बाएँ वाले से बदलें	Intercambiar con la izquierda	تبديل العمود مع الأيسر	Échanger avec la gauche	বাম কলামের সাথে অদলবদল	Trocar com a esquerda	بائیں کالم سے تبادلہ
+Swap column with its right neighbor	与右侧列交换	कॉलम को दाएँ वाले से बदलें	Intercambiar con la derecha	تبديل العمود مع الأيمن	Échanger avec la droite	ডান কলামের সাথে অদলবদল	Trocar com a direita	دائیں کالم سے تبادلہ
+Move window up in the column	在列中上移窗口	विंडो को कॉलम में ऊपर ले जाएँ	Subir ventana	نقل النافذة لأعلى	Monter la fenêtre	উইন্ডো উপরে সরান	Mover janela para cima	ونڈو اوپر کریں
+Move window down in the column	在列中下移窗口	विंडो को कॉलम में नीचे ले जाएँ	Bajar ventana	نقل النافذة لأسفل	Descendre la fenêtre	উইন্ডো নিচে সরান	Mover janela para baixo	ونڈو نیچے کریں
+Move window to the very start of the strip	将窗口移到最前	विंडो को पट्टी के आरंभ में ले जाएँ	Mover ventana al principio	نقل النافذة إلى بداية الشريط	Déplacer au début	উইন্ডো শুরুতে সরান	Mover para o início	ونڈو کو شروع میں لے جائیں
+Move window to the very end of the strip	将窗口移到最后	विंडो को पट्टी के अंत में ले जाएँ	Mover ventana al final	نقل النافذة إلى نهاية الشريط	Déplacer à la fin	উইন্ডো শেষে সরান	Mover para o fim	ونڈو کو آخر میں لے جائیں
+Expel window from the column into a new column on the left	将窗口分离到左侧新列	विंडो को बाईं ओर नए कॉलम में निकालें	Sacar ventana a nueva columna izquierda	إخراج النافذة لعمود جديد يسارًا	Extraire vers une colonne à gauche	উইন্ডো বামে নতুন কলামে নিন	Expulsar para nova coluna à esquerda	ونڈو کو بائیں نئے کالم میں نکالیں
+Expel window from the column into a new column on the right	将窗口分离到右侧新列	विंडो को दाईं ओर नए कॉलम में निकालें	Sacar ventana a nueva columna derecha	إخراج النافذة لعمود جديد يمينًا	Extraire vers une colonne à droite	উইন্ডো ডানে নতুন কলামে নিন	Expulsar para nova coluna à direita	ونڈو کو دائیں نئے کالم میں نکالیں
+Pull window into the left column, below its windows	将窗口并入左侧列底部	विंडो को बाएँ कॉलम में नीचे जोड़ें	Meter ventana en la columna izquierda	ضم النافذة إلى العمود الأيسر	Intégrer à la colonne de gauche	উইন্ডো বাম কলামে নিন	Puxar para a coluna esquerda	ونڈو کو بائیں کالم میں لائیں
+Pull window into the right column, below its windows	将窗口并入右侧列底部	विंडो को दाएँ कॉलम में नीचे जोड़ें	Meter ventana en la columna derecha	ضم النافذة إلى العمود الأيمن	Intégrer à la colonne de droite	উইন্ডো ডান কলামে নিন	Puxar para a coluna direita	ونڈو کو دائیں کالم میں لائیں
+Center column on screen	将列居中	कॉलम को स्क्रीन के बीच रखें	Centrar columna	توسيط العمود	Centrer la colonne	কলাম মাঝে আনুন	Centralizar coluna	کالم درمیان میں کریں
+Cycle column width presets	切换列宽预设	कॉलम चौड़ाई प्रीसेट बदलें	Alternar anchos	تبديل أعراض العمود	Alterner les largeurs	কলামের প্রস্থ পাল্টান	Alternar larguras	کالم چوڑائی بدلیں
+Cycle window height presets	切换窗口高度预设	विंडो ऊँचाई प्रीसेट बदलें	Alternar alturas	تبديل ارتفاعات النافذة	Alterner les hauteurs	উইন্ডোর উচ্চতা পাল্টান	Alternar alturas	ونڈو اونچائی بدلیں
+Reset window height	重置窗口高度	विंडो ऊँचाई रीसेट करें	Restablecer altura	إعادة ضبط الارتفاع	Réinitialiser la hauteur	উচ্চতা রিসেট	Redefinir altura	اونچائی ری سیٹ کریں
+Width +10%	宽度 +10%	चौड़ाई +10%	Ancho +10%	العرض +10%	Largeur +10 %	প্রস্থ +10%	Largura +10%	چوڑائی +10%
+Width -10%	宽度 -10%	चौड़ाई -10%	Ancho -10%	العرض -10%	Largeur -10 %	প্রস্থ -10%	Largura -10%	چوڑائی -10%
+Height +10%	高度 +10%	ऊँचाई +10%	Alto +10%	الارتفاع +10%	Hauteur +10 %	উচ্চতা +10%	Altura +10%	اونچائی +10%
+Height -10%	高度 -10%	ऊँचाई -10%	Alto -10%	الارتفاع -10%	Hauteur -10 %	উচ্চতা -10%	Altura -10%	اونچائی -10%
+Maximize column to full screen width	列最大化至全屏宽度	कॉलम को पूरी चौड़ाई दें	Maximizar columna	تكبير العمود لعرض الشاشة	Maximiser la colonne	কলাম পুরো প্রস্থে বড় করুন	Maximizar coluna	کالم پوری چوڑائی پر کریں
+Fullscreen window	窗口全屏	विंडो पूर्ण स्क्रीन	Ventana a pantalla completa	نافذة بملء الشاشة	Fenêtre en plein écran	পূর্ণ পর্দা উইন্ডো	Janela em tela cheia	فل اسکرین ونڈو
+Fullscreen monitor	显示器全屏	मॉनिटर पूर्ण स्क्रीन	Monitor a pantalla completa	ملء الشاشة بالكامل	Plein écran sur le moniteur	পুরো মনিটর	Monitor em tela cheia	پورا مانیٹر
+Close window	关闭窗口	विंडो बंद करें	Cerrar ventana	إغلاق النافذة	Fermer la fenêtre	উইন্ডো বন্ধ	Fechar janela	ونڈو بند کریں
+Minimize window to the taskbar	最小化到任务栏	टास्कबार में छोटा करें	Minimizar a la barra	تصغير إلى شريط المهام	Réduire dans la barre	টাস্কবারে মিনিমাইজ	Minimizar para a barra	ٹاسک بار میں چھوٹا کریں
+Toggle floating window	切换浮动窗口	फ़्लोटिंग विंडो टॉगल करें	Alternar ventana flotante	تبديل النافذة العائمة	Fenêtre flottante oui/non	ভাসমান উইন্ডো টগল	Alternar janela flutuante	تیرتی ونڈو آن/آف
+Focus monitor to the left	聚焦左侧显示器	बाएँ मॉनिटर पर फ़ोकस	Enfocar monitor izquierdo	التركيز على الشاشة اليسرى	Focus écran de gauche	বাম মনিটরে ফোকাস	Focar monitor esquerdo	بائیں مانیٹر پر فوکس
+Focus monitor to the right	聚焦右侧显示器	दाएँ मॉनिटर पर फ़ोकस	Enfocar monitor derecho	التركيز على الشاشة اليمنى	Focus écran de droite	ডান মনিটরে ফোকাস	Focar monitor direito	دائیں مانیٹر پر فوکس
+Move window to the left monitor	将窗口移到左侧显示器	विंडो बाएँ मॉनिटर पर ले जाएँ	Mover al monitor izquierdo	نقل النافذة للشاشة اليسرى	Vers l’écran de gauche	বাম মনিটরে সরান	Mover ao monitor esquerdo	بائیں مانیٹر پر لے جائیں
+Move window to the right monitor	将窗口移到右侧显示器	विंडो दाएँ मॉनिटर पर ले जाएँ	Mover al monitor derecho	نقل النافذة للشاشة اليمنى	Vers l’écran de droite	ডান মনিটরে সরান	Mover ao monitor direito	دائیں مانیٹر پر لے جائیں
+Overview	总览	अवलोकन	Vista general	نظرة عامة	Vue d’ensemble	ওভারভিউ	Visão geral	جائزہ
+Switch to workspace	切换到工作区	कार्यक्षेत्र पर जाएँ	Ir al espacio	الانتقال لمساحة العمل	Aller à l’espace	ওয়ার্কস্পেসে যান	Ir para a área	ورک اسپیس پر جائیں
+Move window to workspace	将窗口移到工作区	विंडो कार्यक्षेत्र में ले जाएँ	Mover ventana al espacio	نقل النافذة لمساحة العمل	Déplacer vers l’espace	উইন্ডো ওয়ার্কস্পেসে সরান	Mover janela para a área	ونڈو ورک اسپیس میں لے جائیں
+Move current workspace up in the list	当前工作区上移	कार्यक्षेत्र सूची में ऊपर करें	Subir espacio actual	رفع مساحة العمل	Monter l’espace actuel	ওয়ার্কস্পেস উপরে সরান	Subir área atual	ورک اسپیس اوپر کریں
+Move current workspace down in the list	当前工作区下移	कार्यक्षेत्र सूची में नीचे करें	Bajar espacio actual	خفض مساحة العمل	Descendre l’espace actuel	ওয়ার্কস্পেস নিচে সরান	Descer área atual	ورک اسپیس نیچے کریں
+Move current workspace to position	将当前工作区移到位置	कार्यक्षेत्र को इस स्थान पर ले जाएँ	Mover espacio a la posición	نقل مساحة العمل للموضع	Placer l’espace en position	ওয়ার্কস্পেস অবস্থানে সরান	Mover área para a posição	ورک اسپیس مقام پر لے جائیں
+Open the selected window	打开所选窗口	चुनी विंडो खोलें	Abrir ventana seleccionada	فتح النافذة المحددة	Ouvrir la sélection	নির্বাচিত উইন্ডো খুলুন	Abrir janela selecionada	منتخب ونڈو کھولیں
+Select up	向上选择	ऊपर चुनें	Seleccionar arriba	تحديد للأعلى	Sélection haut	উপরে নির্বাচন	Selecionar acima	اوپر منتخب کریں
+Select down	向下选择	नीचे चुनें	Seleccionar abajo	تحديد للأسفل	Sélection bas	নিচে নির্বাচন	Selecionar abaixo	نیچے منتخب کریں
+Select left	向左选择	बाएँ चुनें	Seleccionar izquierda	تحديد لليسار	Sélection gauche	বামে নির্বাচন	Selecionar à esquerda	بائیں منتخب کریں
+Select right	向右选择	दाएँ चुनें	Seleccionar derecha	تحديد لليمين	Sélection droite	ডানে নির্বাচন	Selecionar à direita	دائیں منتخب کریں
+Tabs in the focused column: on / off	当前列标签页：开/关	फ़ोकस कॉलम में टैब: चालू/बंद	Pestañas en la columna: sí/no	تبويبات العمود: تشغيل/إيقاف	Onglets de colonne : oui/non	কলামে ট্যাব: চালু/বন্ধ	Abas na coluna: ligar/desligar	کالم میں ٹیبز: آن/آف
+Show the hotkey cheat sheet	显示快捷键列表	शॉर्टकट सूची दिखाएँ	Mostrar lista de atajos	عرض قائمة الاختصارات	Afficher les raccourcis	হটকি তালিকা দেখান	Mostrar lista de atalhos	شارٹ کٹ فہرست دکھائیں
+Close the selected window	关闭所选窗口	चुनी विंडो बंद करें	Cerrar ventana seleccionada	إغلاق النافذة المحددة	Fermer la sélection	নির্বাচিত উইন্ডো বন্ধ	Fechar janela selecionada	منتخب ونڈو بند کریں
+Search windows by title	按标题搜索窗口	शीर्षक से विंडो खोजें	Buscar ventanas por título	البحث بعنوان النافذة	Chercher par titre	শিরোনামে উইন্ডো খুঁজুন	Buscar janelas por título	عنوان سے ونڈو تلاش کریں
+Focus	焦点	फ़ोकस	Foco	التركيز	Focus	ফোকাস	Foco	فوکس
+Moving	移动	स्थानांतरण	Mover	النقل	Déplacement	সরানো	Mover	منتقلی
+Columns	列	कॉलम	Columnas	الأعمدة	Colonnes	কলাম	Colunas	کالم
+Size	大小	आकार	Tamaño	الحجم	Taille	আকার	Tamanho	سائز
+Window	窗口	विंडो	Ventana	النافذة	Fenêtre	উইন্ডো	Janela	ونڈو
+Monitors	显示器	मॉनिटर	Monitores	الشاشات	Écrans	মনিটর	Monitores	مانیٹرز
+Workspaces	工作区	कार्यक्षेत्र	Espacios	مساحات العمل	Espaces	ওয়ার্কস্পেস	Áreas	ورک اسپیسز
+Animate windows	窗口动画	विंडो एनिमेशन	Animar ventanas	تحريك النوافذ	Animer les fenêtres	উইন্ডো অ্যানিমেশন	Animar janelas	ونڈو اینیمیشن
+Animate workspace switching	工作区切换动画	कार्यक्षेत्र बदलने का एनिमेशन	Animar cambio de espacio	تحريك تبديل المساحات	Animer le changement d’espace	ওয়ার্কস্পেস বদলের অ্যানিমেশন	Animar troca de área	ورک اسپیس تبدیلی اینیمیشن
+Animate the overview	总览动画	अवलोकन एनिमेशन	Animar vista general	تحريك النظرة العامة	Animer la vue d’ensemble	ওভারভিউ অ্যানিমেশন	Animar visão geral	جائزہ اینیمیشن
+Active window opacity	活动窗口不透明度	सक्रिय विंडो अपारदर्शिता	Opacidad de ventana activa	عتامة النافذة النشطة	Opacité fenêtre active	সক্রিয় উইন্ডোর অস্বচ্ছতা	Opacidade da janela ativa	فعال ونڈو دھندلاہٹ
+Inactive windows opacity	非活动窗口不透明度	निष्क्रिय विंडो अपारदर्शिता	Opacidad de ventanas inactivas	عتامة النوافذ غير النشطة	Opacité fenêtres inactives	নিষ্ক্রিয় উইন্ডোর অস্বচ্ছতা	Opacidade das inativas	غیر فعال ونڈوز دھندلاہٹ
+Type to search windows…	输入以搜索窗口…	विंडो खोजने के लिए लिखें…	Escribe para buscar ventanas…	اكتب للبحث عن النوافذ…	Tapez pour chercher…	উইন্ডো খুঁজতে লিখুন…	Digite para buscar janelas…	ونڈو تلاش کرنے کو لکھیں…
+Rules applied to windows	已应用规则的窗口	नियम लागू विंडो	Ventanas con reglas aplicadas	النوافذ المطبقة عليها القواعد	Fenêtres mises à jour	নিয়ম প্রয়োগ করা উইন্ডো	Janelas com regras aplicadas	قواعد لاگو ونڈوز
+Find a setting	查找设置	कोई सेटिंग खोजें	Buscar un ajuste	البحث عن إعداد	Rechercher un paramètre	সেটিং খুঁজুন	Localizar uma configuração	کوئی ترتیب تلاش کریں
+
+Remember window layout after restart	重启后记住窗口布局	पुनः आरंभ के बाद विंडो लेआउट याद रखें	Recordar la disposición tras reiniciar	تذكّر تخطيط النوافذ بعد إعادة التشغيل	Mémoriser la disposition après redémarrage	রিস্টার্টের পর উইন্ডো বিন্যাস মনে রাখুন	Lembrar o layout após reiniciar	ری اسٹارٹ کے بعد ونڈو ترتیب یاد رکھیں
+Return the moved window to its place	将移动的窗口放回原位	खिसकाई विंडो को वापस रखें	Devolver la ventana movida a su sitio	إعادة النافذة المنقولة إلى مكانها	Remettre la fenêtre déplacée	সরানো উইন্ডো আগের জায়গায় ফেরান	Devolver a janela movida ao lugar	منتقل ونڈو واپس رکھیں
+
+New version available	有新版本	नया संस्करण उपलब्ध है	Nueva versión disponible	يتوفر إصدار جديد	Nouvelle version disponible	নতুন সংস্করণ পাওয়া যাচ্ছে	Nova versão disponível	نیا ورژن دستیاب ہے
+Download it on the About page	请在“关于”页面下载	इसे परिचय पृष्ठ से डाउनलोड करें	Descárgala en la página Acerca de	نزّله من صفحة حول	Téléchargez-la sur la page À propos	সম্পর্কে পাতা থেকে ডাউনলোড করুন	Baixe na página Sobre	تعارف کے صفحے سے ڈاؤن لوڈ کریں
+The new version is in your Downloads folder	新版本已保存到“下载”文件夹	नया संस्करण डाउनलोड फ़ोल्डर में है	La nueva versión está en Descargas	الإصدار الجديد في مجلد التنزيلات	La nouvelle version est dans Téléchargements	নতুন সংস্করণ ডাউনলোড ফোল্ডারে আছে	A nova versão está em Downloads	نیا ورژن ڈاؤن لوڈز فولڈر میں ہے
+You have the latest version	已是最新版本	आपके पास नवीनतम संस्करण है	Tienes la última versión	لديك أحدث إصدار	Vous avez la dernière version	আপনার কাছে সর্বশেষ সংস্করণ আছে	Você tem a versão mais recente	آپ کے پاس تازہ ترین ورژن ہے
+Could not check for updates	无法检查更新	अपडेट की जाँच नहीं हो सकी	No se pudo buscar actualizaciones	تعذّر التحقق من التحديثات	Impossible de vérifier les mises à jour	আপডেট যাচাই করা যায়নি	Não foi possível verificar atualizações	اپ ڈیٹس چیک نہ ہو سکیں
+Automatic update check	自动检查更新	स्वचालित अपडेट जाँच	Buscar actualizaciones automáticamente	التحقق التلقائي من التحديثات	Vérification automatique des mises à jour	স্বয়ংক্রিয় আপডেট যাচাই	Verificar atualizações automaticamente	اپ ڈیٹس کی خودکار جانچ
