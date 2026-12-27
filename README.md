@@ -1,7 +1,7 @@
 <div align="center">
   <img src="NiriWin.ico" width="70" alt="NiriWin Logo">
   <br />
-  <strong>NiriWin</strong> — a scrollable tiling window 11 manager for Windows inspired by Niri!
+  <strong>NiriWin</strong> — a scrollable tiling Window 11 manager for Windows inspired by Niri!
 </div>
 
 
